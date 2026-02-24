@@ -1,0 +1,681 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NDR-PC | Servicii IT Profesionale</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Cursor glow effect -->
+    <div class="cursor-glow" id="cursorGlow"></div>
+
+    <!-- Preloader -->
+    <div class="preloader" id="preloader">
+        <div class="preloader-inner">
+            <div class="preloader-logo">NDR</div>
+            <div class="preloader-bar">
+                <div class="preloader-bar-fill"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <span class="logo-text">NDR</span>
+                <span class="logo-accent">-PC</span>
+            </a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#acasa" class="nav-link active" data-section="acasa">Acasă</a></li>
+                <li><a href="#servicii" class="nav-link" data-section="servicii">Servicii</a></li>
+                <li><a href="#despre" class="nav-link" data-section="despre">De ce noi</a></li>
+                <li><a href="#buyback" class="nav-link" data-section="buyback">Buyback</a></li>
+                <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="https://ndr-pc.ro/account/login" class="nav-icon" title="Contul meu">
+                    <i class="fas fa-user"></i>
+                </a>
+                <a href="https://ndr-pc.ro/cart" class="nav-icon cart-icon" title="Coș">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="cart-badge">0</span>
+                </a>
+                <button class="nav-toggle" id="navToggle" aria-label="Meniu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="acasa">
+        <canvas id="heroCanvas"></canvas>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="hero-badge" data-aos="fade-down">
+                <i class="fas fa-bolt"></i>
+                <span>Giveaway coming soon - stați aproape!</span>
+            </div>
+            <h1 class="hero-title" data-aos="fade-up">
+                <span class="line">Bine ai venit la</span>
+                <span class="line highlight">
+                    <span class="letter-wrap">N</span><span class="letter-wrap">D</span><span class="letter-wrap">R</span><span class="letter-wrap accent">!</span>
+                </span>
+            </h1>
+            <p class="hero-subtitle" data-aos="fade-up" data-aos-delay="200">
+                Produse și Servicii IT pentru pasionații de tehnologie — <br>
+                <span class="typed-text" id="typedText"></span><span class="typed-cursor">|</span>
+            </p>
+            <div class="hero-cta" data-aos="fade-up" data-aos-delay="400">
+                <a href="#servicii" class="btn btn-primary">
+                    <span>Descoperă Serviciile</span>
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+                <a href="#contact" class="btn btn-outline">
+                    <span>Contactează-ne</span>
+                </a>
+            </div>
+            <div class="hero-stats" data-aos="fade-up" data-aos-delay="600">
+                <div class="stat">
+                    <span class="stat-number" data-count="500">0</span>
+                    <span class="stat-plus">+</span>
+                    <span class="stat-label">Clienți mulțumiți</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <span class="stat-number" data-count="1000">0</span>
+                    <span class="stat-plus">+</span>
+                    <span class="stat-label">Dispozitive reparate</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <span class="stat-number" data-count="4">0</span>
+                    <span class="stat-plus">+</span>
+                    <span class="stat-label">Ani experiență</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <span>Scroll</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- Marquee Section -->
+    <div class="marquee-section">
+        <div class="marquee-track">
+            <div class="marquee-content">
+                <span>ASAMBLARE PC</span>
+                <span class="marquee-dot">◆</span>
+                <span>MENTENANȚĂ</span>
+                <span class="marquee-dot">◆</span>
+                <span>REPARAȚII</span>
+                <span class="marquee-dot">◆</span>
+                <span>CONSOLE</span>
+                <span class="marquee-dot">◆</span>
+                <span>LAPTOP</span>
+                <span class="marquee-dot">◆</span>
+                <span>COMPONENTE</span>
+                <span class="marquee-dot">◆</span>
+                <span>SOFTWARE</span>
+                <span class="marquee-dot">◆</span>
+                <span>ASAMBLARE PC</span>
+                <span class="marquee-dot">◆</span>
+                <span>MENTENANȚĂ</span>
+                <span class="marquee-dot">◆</span>
+                <span>REPARAȚII</span>
+                <span class="marquee-dot">◆</span>
+                <span>CONSOLE</span>
+                <span class="marquee-dot">◆</span>
+                <span>LAPTOP</span>
+                <span class="marquee-dot">◆</span>
+                <span>COMPONENTE</span>
+                <span class="marquee-dot">◆</span>
+                <span>SOFTWARE</span>
+                <span class="marquee-dot">◆</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Services Section -->
+    <section class="services" id="servicii">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag"><i class="fas fa-wrench"></i> Serviciile noastre</span>
+                <h2 class="section-title">Cele mai populare <span class="text-gradient">servicii</span></h2>
+                <p class="section-desc">Soluții profesionale pentru orice problemă IT. De la asamblare la reparații complexe.</p>
+            </div>
+
+            <!-- Service Filter Tabs -->
+            <div class="service-tabs" data-aos="fade-up">
+                <button class="tab-btn active" data-filter="all">Toate</button>
+                <button class="tab-btn" data-filter="pc">PC</button>
+                <button class="tab-btn" data-filter="laptop">Laptop</button>
+                <button class="tab-btn" data-filter="console">Console</button>
+                <button class="tab-btn" data-filter="software">Software</button>
+            </div>
+
+            <div class="services-grid">
+                <!-- Service Card 1 -->
+                <div class="service-card" data-category="pc" data-aos="fade-up" data-aos-delay="0">
+                    <div class="card-image">
+                        <img src="https://ndr-pc.ro/cdn/shop/files/rn-image_picker_lib_temp_7f8fca67-d383-4587-bc90-8760a85a9041.jpg?v=1728390464&width=600" alt="Asamblare PC" loading="lazy">
+                        <div class="card-overlay">
+                            <span class="card-category">PC</span>
+                        </div>
+                    </div>
+                    <div class="card-body">
+                        <h3 class="card-title">Asamblare PC</h3>
+                        <p class="card-desc">Asamblare profesională a configurației tale de vis, cu cable management impecabil.</p>
+                        <div class="card-footer">
+                            <div class="card-price">
+                                <span class="price-value">499,99 lei</span>
+                            </div>
+                            <a href="https://ndr-pc.ro/products/asamblare-pc" class="card-btn">
+                                <i class="fas fa-shopping-cart"></i>
+                                <span>Adaugă</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service Card 2 -->
+                <div class="service-card" data-category="pc" data-aos="fade-up" data-aos-delay="100">
+                    <div class="card-image">
+                        <img src="https://ndr-pc.ro/cdn/shop/files/WhatsApp_Image_2025-09-11_at_19.33.23.jpg?v=1758653251&width=600" alt="Mentenanță PC" loading="lazy">
+                        <div class="card-overlay">
+                            <span class="card-category">PC</span>
+                        </div>
+                    </div>
+                    <div class="card-body">
+                        <h3 class="card-title">Mentenanță PC</h3>
+                        <p class="card-desc">Curățare completă, schimb pastă termică și optimizare pentru performanță maximă.</p>
+                        <div class="card-footer">
+                            <div class="card-price">
+                                <span class="price-from">De la</span>
+                                <span class="price-value">249,99 lei</span>
+                            </div>
+                            <a href="https://ndr-pc.ro/products/servicii-it" class="card-btn">
+                                <i class="fas fa-cog"></i>
+                                <span>Opțiuni</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service Card 3 -->
+                <div class="service-card" data-category="laptop" data-aos="fade-up" data-aos-delay="200">
+                    <div class="card-image">
+                        <img src="https://ndr-pc.ro/cdn/shop/products/curatarelaptop-total.png?v=1658826374&width=600" alt="Mentenanță Laptop" loading="lazy">
+                        <div class="card-overlay">
+                            <span class="card-category">Laptop</span>
+                        </div>
+                    </div>
+                    <div class="card-body">
+                        <h3 class="card-title">Mentenanță Laptop</h3>
+                        <p class="card-desc">Servicii complete de întreținere și curățare pentru laptop-ul tău.</p>
+                        <div class="card-footer">
+                            <div class="card-price">
+                                <span class="price-from">De la</span>
+                                <span class="price-value">249,99 lei</span>
+                            </div>
+                            <a href="https://ndr-pc.ro/products/mentenan%C8%9Ba-laptop" class="card-btn">
+                                <i class="fas fa-cog"></i>
+                                <span>Opțiuni</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service Card 4 -->
+                <div class="service-card" data-category="console" data-aos="fade-up" data-aos-delay="0">
+                    <div class="card-image">
+                        <img src="https://ndr-pc.ro/cdn/shop/files/WhatsApp_Image_2025-10-01_at_01.39.49_56b334e6.jpg?v=1759272165&width=600" alt="Mentenanță Console" loading="lazy">
+                        <div class="card-overlay">
+                            <span class="card-category">Console</span>
+                        </div>
+                    </div>
+                    <div class="card-body">
+                        <h3 class="card-title">Mentenanță Console</h3>
+                        <p class="card-desc">Curățare și întreținere pentru Xbox, PlayStation și alte console de gaming.</p>
+                        <div class="card-footer">
+                            <div class="card-price">
+                                <span class="price-from">De la</span>
+                                <span class="price-value">199,99 lei</span>
+                            </div>
+                            <a href="https://ndr-pc.ro/products/mentenan%C8%9Ba-console-xbox-ps" class="card-btn">
+                                <i class="fas fa-cog"></i>
+                                <span>Opțiuni</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service Card 5 -->
+                <div class="service-card" data-category="console" data-aos="fade-up" data-aos-delay="100">
+                    <div class="card-image">
+                        <img src="https://ndr-pc.ro/cdn/shop/files/rn-image_picker_lib_temp_331eb173-4f47-41a6-bf59-0c93f837d50b.jpg?v=1745943695&width=600" alt="Înlocuire mufa HDMI" loading="lazy">
+                        <div class="card-overlay">
+                            <span class="card-category">Console</span>
+                        </div>
+                    </div>
+                    <div class="card-body">
+                        <h3 class="card-title">Înlocuire Mufa HDMI</h3>
+                        <p class="card-desc">Reparație profesională a mufei HDMI pentru console și alte dispozitive.</p>
+                        <div class="card-footer">
+                            <div class="card-price">
+                                <span class="price-from">De la</span>
+                                <span class="price-value">299,99 lei</span>
+                            </div>
+                            <a href="https://ndr-pc.ro/products/inlocuire-mufa-hdmi" class="card-btn">
+                                <i class="fas fa-cog"></i>
+                                <span>Opțiuni</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service Card 6 -->
+                <div class="service-card" data-category="laptop" data-aos="fade-up" data-aos-delay="200">
+                    <div class="card-image">
+                        <img src="https://ndr-pc.ro/cdn/shop/files/WhatsAppImage2025-09-21at17.50.37_1.jpg?v=1758913802&width=600" alt="Reconditionare balamale" loading="lazy">
+                        <div class="card-overlay">
+                            <span class="card-category">Laptop</span>
+                        </div>
+                    </div>
+                    <div class="card-body">
+                        <h3 class="card-title">Recondiționare Balamale</h3>
+                        <p class="card-desc">Reparație și recondiționare profesională a balamalelor de laptop.</p>
+                        <div class="card-footer">
+                            <div class="card-price">
+                                <span class="price-from">De la</span>
+                                <span class="price-value">199,99 lei</span>
+                            </div>
+                            <a href="https://ndr-pc.ro/products/reconditionare-balamale" class="card-btn">
+                                <i class="fas fa-cog"></i>
+                                <span>Opțiuni</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service Card 7 -->
+                <div class="service-card" data-category="console" data-aos="fade-up" data-aos-delay="0">
+                    <div class="card-image">
+                        <img src="https://ndr-pc.ro/cdn/shop/files/ps5main.jpg?v=1745940572&width=600" alt="Reparatie stick drift" loading="lazy">
+                        <div class="card-overlay">
+                            <span class="card-category">Console</span>
+                        </div>
+                    </div>
+                    <div class="card-body">
+                        <h3 class="card-title">Reparație Stick Drift</h3>
+                        <p class="card-desc">Repararea problemelor de stick drift pentru controllere PS4, PS5, Xbox.</p>
+                        <div class="card-footer">
+                            <div class="card-price">
+                                <span class="price-from">De la</span>
+                                <span class="price-value">149,99 lei</span>
+                            </div>
+                            <a href="https://ndr-pc.ro/products/reparatie-stick-drift" class="card-btn">
+                                <i class="fas fa-cog"></i>
+                                <span>Opțiuni</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service Card 8 -->
+                <div class="service-card" data-category="console" data-aos="fade-up" data-aos-delay="100">
+                    <div class="card-image">
+                        <img src="https://ndr-pc.ro/cdn/shop/files/rn-image_picker_lib_temp_c137cad7-e95a-4e54-8b6a-d0af1c0d1fb8.jpg?v=1764380371&width=600" alt="Înlocuire thumb grip-uri" loading="lazy">
+                        <div class="card-overlay">
+                            <span class="card-category">Console</span>
+                        </div>
+                    </div>
+                    <div class="card-body">
+                        <h3 class="card-title">Înlocuire Thumb Grip-uri</h3>
+                        <p class="card-desc">Înlocuire rapidă a thumb grip-urilor pentru o experiență de gaming mai bună.</p>
+                        <div class="card-footer">
+                            <div class="card-price">
+                                <span class="price-value">59,99 lei</span>
+                            </div>
+                            <a href="https://ndr-pc.ro/products/inlocuire-thumb-grip-uri" class="card-btn">
+                                <i class="fas fa-shopping-cart"></i>
+                                <span>Adaugă</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service Card 9 -->
+                <div class="service-card" data-category="pc" data-aos="fade-up" data-aos-delay="200">
+                    <div class="card-image">
+                        <img src="https://ndr-pc.ro/cdn/shop/files/WhatsApp_Image_2026-02-03_at_17.37.14_1.jpg?v=1770157038&width=600" alt="Înlocuire componente" loading="lazy">
+                        <div class="card-overlay">
+                            <span class="card-category">PC</span>
+                        </div>
+                    </div>
+                    <div class="card-body">
+                        <h3 class="card-title">Înlocuire Componente</h3>
+                        <p class="card-desc">Upgrade și înlocuire componente: RAM, SSD, placă video și altele.</p>
+                        <div class="card-footer">
+                            <div class="card-price">
+                                <span class="price-from">De la</span>
+                                <span class="price-value">49,99 lei</span>
+                            </div>
+                            <a href="https://ndr-pc.ro/products/inlocuire-componente" class="card-btn">
+                                <i class="fas fa-cog"></i>
+                                <span>Opțiuni</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service Card 10 -->
+                <div class="service-card" data-category="pc" data-aos="fade-up" data-aos-delay="0">
+                    <div class="card-image">
+                        <img src="https://ndr-pc.ro/cdn/shop/products/curatarepastaprocesor_63a9bbcb-2fa4-4265-8ec8-0e1cc3317ba5.png?v=1658908649&width=600" alt="Schimb pastă termoconductoare" loading="lazy"> 
+                        <div class="card-overlay">
+                            <span class="card-category">PC</span>
+                        </div>
+                    </div>
+                    <div class="card-body">
+                        <h3 class="card-title">Schimb Pastă Termică</h3>
+                        <p class="card-desc">Înlocuire pastă termoconductoare pentru temperaturi optime.</p>
+                        <div class="card-footer">
+                            <div class="card-price">
+                                <span class="price-from">De la</span>
+                                <span class="price-value">99,99 lei</span>
+                            </div>
+                            <a href="https://ndr-pc.ro/products/inlocuire-pasta-termoconductoare-componente" class="card-btn">
+                                <i class="fas fa-cog"></i>
+                                <span>Opțiuni</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service Card 11 -->
+                <div class="service-card" data-category="software" data-aos="fade-up" data-aos-delay="100">
+                    <div class="card-image">
+                        <img src="https://ndr-pc.ro/cdn/shop/products/windowslogo.png?v=1665433563&width=600" alt="Instalare sistem de operare" loading="lazy">
+                        <div class="card-overlay">
+                            <span class="card-category">Software</span>
+                        </div>
+                    </div>
+                    <div class="card-body">
+                        <h3 class="card-title">Instalare Sistem de Operare</h3>
+                        <p class="card-desc">Instalare Windows, Linux și configurare completă a sistemului.</p>
+                        <div class="card-footer">
+                            <div class="card-price">
+                                <span class="price-from">De la</span>
+                                <span class="price-value">149,99 lei</span>
+                            </div>
+                            <a href="https://ndr-pc.ro/products/instalare-sistem-de-operare" class="card-btn">
+                                <i class="fas fa-cog"></i>
+                                <span>Opțiuni</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service Card 12 -->
+                <div class="service-card" data-category="software" data-aos="fade-up" data-aos-delay="200">
+                    <div class="card-image">
+                        <img src="https://ndr-pc.ro/cdn/shop/products/optimizarelogo.png?v=1665434214&width=600" alt="Optimizare sistem de operare" loading="lazy">
+                        <div class="card-overlay">
+                            <span class="card-category">Software</span>
+                        </div>
+                    </div>
+                    <div class="card-body">
+                        <h3 class="card-title">Optimizare Sistem</h3>
+                        <p class="card-desc">Optimizare completă a sistemului de operare pentru performanță maximă.</p>
+                        <div class="card-footer">
+                            <div class="card-price">
+                                <span class="price-value">99,99 lei</span>
+                            </div>
+                            <a href="https://ndr-pc.ro/products/optimizare-sistem-de-operare" class="card-btn">
+                                <i class="fas fa-shopping-cart"></i>
+                                <span>Adaugă</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="services-cta" data-aos="fade-up">
+                <a href="https://ndr-pc.ro/pages/servicii-it-1" class="btn btn-primary btn-lg">
+                    <span>Vezi Toate Serviciile IT</span>
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Us / Features Section -->
+    <section class="features" id="despre">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag"><i class="fas fa-star"></i> De ce noi</span>
+                <h2 class="section-title">Descoperă ce ne face să <span class="text-gradient">ieșim în evidență</span></h2>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="0">
+                    <div class="feature-icon">
+                        <i class="fas fa-truck-fast"></i>
+                    </div>
+                    <h3>Livrare Gratuită</h3>
+                    <p>Pentru comenzile ce depășesc suma de 199 RON. Rapid și fără grijă.</p>
+                </div>
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="feature-icon">
+                        <i class="fas fa-gift"></i>
+                    </div>
+                    <h3>Cadou</h3>
+                    <p>Valabil pentru orice comandă realizată pe website. O surpriză de la noi!</p>
+                </div>
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="feature-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3>Livrare Rapidă</h3>
+                    <p>Pentru produsele aflate în stoc, livrarea se va face în 1-3 zile lucrătoare.</p>
+                </div>
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="feature-icon">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <h3>Asistență & Suport</h3>
+                    <p>De Luni până Vineri între orele 10:00 - 16:00 suntem aici pentru tine.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Buyback Section -->
+    <section class="buyback" id="buyback">
+        <div class="buyback-bg">
+            <div class="buyback-shape shape-1"></div>
+            <div class="buyback-shape shape-2"></div>
+        </div>
+        <div class="container">
+            <div class="buyback-content" data-aos="fade-up">
+                <div class="buyback-text">
+                    <span class="section-tag"><i class="fas fa-recycle"></i> Buyback</span>
+                    <h2 class="section-title">Vrei să renunți la <span class="text-gradient">dispozitivul tău?</span></h2>
+                    <p>Trimite-ne mai multe detalii despre acesta (pozele sunt necesare, starea acestuia, ce accesorii mai are plus eventualele defecte) și revenim cu o ofertă cât mai rapid posibil!</p>
+                    <a href="https://ndr-pc.ro/pages/contact" class="btn btn-primary btn-lg">
+                        <span>Trimite Detalii</span>
+                        <i class="fas fa-paper-plane"></i>
+                    </a>
+                </div>
+                <div class="buyback-visual">
+                    <div class="buyback-card">
+                        <div class="buyback-icon-grid">
+                            <div class="buyback-item">
+                                <i class="fas fa-laptop"></i>
+                                <span>Laptop</span>
+                            </div>
+                            <div class="buyback-item">
+                                <i class="fas fa-desktop"></i>
+                                <span>Desktop</span>
+                            </div>
+                            <div class="buyback-item">
+                                <i class="fas fa-gamepad"></i>
+                                <span>Console</span>
+                            </div>
+                            <div class="buyback-item">
+                                <i class="fas fa-microchip"></i>
+                                <span>Componente</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Teaser -->
+    <section class="products-teaser">
+        <div class="container">
+            <div class="teaser-content" data-aos="fade-up">
+                <div class="teaser-badge">COMING SOON</div>
+                <h2 class="section-title">Produse <span class="text-gradient">NDR</span></h2>
+                <p>Protejează-ți gadgeturile și simplifică-ți viața cu accesorii și produse de curățare create special pentru dispozitivele tale.</p>
+                <a href="https://ndr-pc.ro/collections/produse-intretinere" class="btn btn-outline">
+                    <span>Vezi Produsele</span>
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag"><i class="fas fa-question-circle"></i> FAQ</span>
+                <h2 class="section-title">Ai <span class="text-gradient">întrebări?</span></h2>
+                <p class="section-desc">Găsești răspunsurile în secțiunea Întrebări frecvente</p>
+            </div>
+            <div class="faq-cta" data-aos="fade-up">
+                <a href="https://ndr-pc.ro/apps/faqs" class="btn btn-primary btn-lg">
+                    <span>Accesează FAQ</span>
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter" id="newsletter">
+        <div class="container">
+            <div class="newsletter-content" data-aos="fade-up">
+                <div class="newsletter-text">
+                    <h2>Fii primul care află de <span class="text-gradient">oferte.</span></h2>
+                    <p>Abonează-te la newsletter, este rapid și gratuit! Promitem să nu facem spam.</p>
+                </div>
+                <form class="newsletter-form" onsubmit="event.preventDefault(); showToast('Mulțumim pentru abonare! 🎉')">
+                    <div class="input-group">
+                        <input type="email" placeholder="Adresa ta de email" required>
+                        <button type="submit" class="btn btn-primary">
+                            <span>Abonează-te</span>
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="footer-glow"></div>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="footer-logo">
+                        <span class="logo-text">NDR</span>
+                        <span class="logo-accent">-PC</span>
+                    </a>
+                    <p class="footer-tagline">Produse și Servicii IT pentru pasionații de tehnologie.</p>
+                    <div class="footer-social">
+                        <a href="https://www.facebook.com/profile.php?id=61555201800306" target="_blank" class="social-link" title="Facebook">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="https://www.instagram.com/ndr.pc/" target="_blank" class="social-link" title="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://www.youtube.com/@ndr_pc" target="_blank" class="social-link" title="YouTube">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                        <a href="https://www.tiktok.com/@ndr.pc" target="_blank" class="social-link" title="TikTok">
+                            <i class="fab fa-tiktok"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Informații Utile</h4>
+                    <ul>
+                        <li><a href="https://ndr-pc.ro/apps/faqs">Întrebări frecvente</a></li>
+                        <li><a href="https://ndr-pc.ro/pages/politica-de-confidentialitate">Politica de confidențialitate</a></li>
+                        <li><a href="https://ndr-pc.ro/policies/refund-policy">Livrare & retur</a></li>
+                        <li><a href="https://ndr-pc.ro/pages/politica-de-cookies">Politica de Cookies</a></li>
+                        <li><a href="https://ndr-pc.ro/policies/terms-of-service">Termeni și condiții</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Servicii</h4>
+                    <ul>
+                        <li><a href="https://ndr-pc.ro/products/asamblare-pc">Asamblare PC</a></li>
+                        <li><a href="https://ndr-pc.ro/products/servicii-it">Mentenanță PC</a></li>
+                        <li><a href="https://ndr-pc.ro/products/mentenan%C8%9Ba-laptop">Mentenanță Laptop</a></li>
+                        <li><a href="https://ndr-pc.ro/products/mentenan%C8%9Ba-console-xbox-ps">Mentenanță Console</a></li>
+                        <li><a href="https://ndr-pc.ro/pages/servicii-it-1">Toate serviciile</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Date Firmă</h4>
+                    <ul>
+                        <li><i class="fas fa-building"></i> CUI: 46601319</li>
+                        <li><i class="fas fa-file-alt"></i> Nr. registru: J01/1066/2022</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Petrești, jud. Alba, Str. Crișan nr. 15</li>
+                        <li><a href="mailto:contact@ndr-pc.ro"><i class="fas fa-envelope"></i> contact@ndr-pc.ro</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="footer-bottom-left">
+                    <p>&copy; 2026 NDR-PC. Toate drepturile rezervate.</p>
+                </div>
+                <div class="footer-bottom-right">
+                    <a href="https://anpc.ro/ce-este-sal/" target="_blank">Soluționarea Alternativă a Litigiilor</a>
+                    <a href="https://ec.europa.eu/consumers/odr" target="_blank">Soluționarea Online a Litigiilor</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast">
+        <div class="toast-content">
+            <i class="fas fa-check-circle"></i>
+            <span id="toastMessage"></span>
+        </div>
+    </div>
+
+    <!-- Back to Top -->
+    <button class="back-to-top" id="backToTop" aria-label="Înapoi sus">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
